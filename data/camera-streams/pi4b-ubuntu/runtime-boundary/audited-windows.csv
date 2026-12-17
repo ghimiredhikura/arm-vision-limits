@@ -1,0 +1,25 @@
+id,block,arrival,cameras,seconds,engine,threads,status,timing_and_quality,min_on_time_fraction,min_relative_hota,peak_rss_mib,peak_sampled_pss_mib,passes_rss_256,passes_pss_256,worst_p95_output_age_ms,pi_flags
+litert-a-synchronized-2-t4,a,synchronized,2,120,litert,4,complete,False,0.9444444444444444,0.9527518755092543,154.30078125,131.2236328125,False,False,666.6666666666572,"Can't open device file: /dev/vcio
+Try creating a device file with: sudo mknod /dev/vcio c 100 0"
+executorch-a-synchronized-2-t4,a,synchronized,2,120,executorch,4,complete,False,0.9583333333333334,0.9625742804665283,143.40625,120.3330078125,False,False,333.3333333333357,"Can't open device file: /dev/vcio
+Try creating a device file with: sudo mknod /dev/vcio c 100 0"
+litert-a-staggered-2-t4,a,staggered,2,120,litert,4,complete,False,0.9583333333333334,0.9646979073352083,154.60546875,131.53515625,False,False,333.3333333333357,"Can't open device file: /dev/vcio
+Try creating a device file with: sudo mknod /dev/vcio c 100 0"
+ncnn-a-staggered-2-t4,a,staggered,2,120,ncnn,4,complete,False,0.9388888888888889,0.9256777772641949,138.234375,115.1767578125,False,False,666.6666666666646,"Can't open device file: /dev/vcio
+Try creating a device file with: sudo mknod /dev/vcio c 100 0"
+litert-b-staggered-2-t4,b,staggered,2,120,litert,4,complete,True,1.0,1.0,154.01953125,130.958984375,True,True,333.3333333333357,"Can't open device file: /dev/vcio
+Try creating a device file with: sudo mknod /dev/vcio c 100 0"
+litert-b-synchronized-2-t4,b,synchronized,2,120,litert,4,complete,False,0.9361111111111111,0.9422884433637035,156.0546875,132.9775390625,False,False,666.6666666666642,"Can't open device file: /dev/vcio
+Try creating a device file with: sudo mknod /dev/vcio c 100 0"
+executorch-b-synchronized-2-t4,b,synchronized,2,120,executorch,4,complete,False,0.9583333333333334,0.9626367836582456,143.26171875,120.19921875,False,False,333.3333333333357,"Can't open device file: /dev/vcio
+Try creating a device file with: sudo mknod /dev/vcio c 100 0"
+executorch-b-staggered-2-t4,b,staggered,2,120,executorch,4,complete,False,0.9833333333333333,0.984538321728786,143.8515625,120.7490234375,False,False,333.3333333333357,"Can't open device file: /dev/vcio
+Try creating a device file with: sudo mknod /dev/vcio c 100 0"
+ncnn-a-synchronized-2-t4,a,synchronized,2,120,ncnn,4,complete,False,0.95,0.9371907007460396,139.703125,116.6328125,False,False,350.00000000000557,"Can't open device file: /dev/vcio
+Try creating a device file with: sudo mknod /dev/vcio c 100 0"
+ncnn-b-synchronized-2-t4,b,synchronized,2,120,ncnn,4,complete,False,0.9277777777777778,0.9282260024375087,138.46875,115.404296875,False,False,666.6666666666645,"Can't open device file: /dev/vcio
+Try creating a device file with: sudo mknod /dev/vcio c 100 0"
+ncnn-b-staggered-2-t4,b,staggered,2,120,ncnn,4,complete,False,0.9555555555555556,0.949842639652274,138.7265625,115.6533203125,False,False,333.3333333333357,"Can't open device file: /dev/vcio
+Try creating a device file with: sudo mknod /dev/vcio c 100 0"
+executorch-a-staggered-2-t4,a,staggered,2,120,executorch,4,complete,True,0.9916666666666667,0.9918720385117892,143.38671875,120.3203125,True,True,333.3333333333357,"Can't open device file: /dev/vcio
+Try creating a device file with: sudo mknod /dev/vcio c 100 0"

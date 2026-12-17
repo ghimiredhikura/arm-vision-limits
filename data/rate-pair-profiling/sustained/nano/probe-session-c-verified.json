@@ -1,0 +1,2856 @@
+[
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert-4.5x0",
+    "route": "litert",
+    "split": "session-c",
+    "rates": [
+      4.5,
+      0
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 131.90625,
+    "min_available_mib": 2884.80078125,
+    "max_cpu_temp_c": 30.0,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.595522235147655,
+    "memory_trace": [
+      {
+        "t_s": 5.073209133930504,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134596,
+            "pss_kib": 114368,
+            "private_kib": 96016,
+            "shared_kib": 38580,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 18.82153796032071
+      },
+      {
+        "t_s": 15.226373602868989,
+        "workers": {
+          "tracking": {
+            "rss_kib": 135696,
+            "pss_kib": 115148,
+            "private_kib": 96476,
+            "shared_kib": 39220,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 19.21560801565647
+      },
+      {
+        "t_s": 25.097489533945918,
+        "workers": {
+          "tracking": {
+            "rss_kib": 135792,
+            "pss_kib": 115244,
+            "private_kib": 96572,
+            "shared_kib": 39220,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 20.378493005409837
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 144,
+        "on_time": 72,
+        "late": 72,
+        "dropped": 0,
+        "fraction": 0.5,
+        "p50_ms": 199.573804740794,
+        "p95_ms": 241.17788571165875,
+        "median_service_ms": 154.47518799919635,
+        "p95_queue_ms": 87.0236651506275,
+        "quality": 0.1842587185344237,
+        "hota": 0.1842587185344237,
+        "idf1": 0.23865877712031558,
+        "person_recall_iou50": 0.16858389527965092,
+        "worker_hwm_kib": 136364,
+        "startup_s": 0.040576254948973656,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.2222222222222222,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 300.0000000206962,
+        "median_forward_ms": 123.59077599830925,
+        "median_process_cpu_ms": 264.0423454999947,
+        "median_post_forward_ms": 2.198112430050969,
+        "guard_drops": 0
+      }
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert-0x4.5",
+    "route": "litert",
+    "split": "session-c",
+    "rates": [
+      0,
+      4.5
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 108.11328125,
+    "min_available_mib": 2913.08203125,
+    "max_cpu_temp_c": 31.0,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.41697191214189,
+    "memory_trace": [
+      {
+        "t_s": 5.079902342054993,
+        "workers": {
+          "segmentation": {
+            "rss_kib": 108724,
+            "pss_kib": 88483,
+            "private_kib": 70124,
+            "shared_kib": 38600,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 19.290555035695434
+      },
+      {
+        "t_s": 15.222498834133148,
+        "workers": {
+          "segmentation": {
+            "rss_kib": 111044,
+            "pss_kib": 90483,
+            "private_kib": 71804,
+            "shared_kib": 39240,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 19.14096809923649
+      },
+      {
+        "t_s": 25.08147662319243,
+        "workers": {
+          "segmentation": {
+            "rss_kib": 109700,
+            "pss_kib": 89139,
+            "private_kib": 70460,
+            "shared_kib": 39240,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 18.37616297416389
+      }
+    ],
+    "streams": {
+      "segmentation": {
+        "scheduled": 144,
+        "on_time": 144,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 94.42995535209775,
+        "p95_ms": 100.48011953476816,
+        "median_service_ms": 93.90173549763858,
+        "p95_queue_ms": 0.600032729562372,
+        "quality": 0.6977629912523173,
+        "worker_hwm_kib": 110708,
+        "startup_s": 0.07852896116673946,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.2222222222222222,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 222.2222222222223,
+        "median_forward_ms": 78.49523494951427,
+        "median_process_cpu_ms": 168.98711399999831,
+        "median_post_forward_ms": 0.18518534488976002,
+        "guard_drops": 0
+      }
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert+litert-4.5x4.5",
+    "route": "litert+litert",
+    "split": "session-c",
+    "rates": [
+      4.5,
+      4.5
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "solo_ids": [
+      "probe-session-c-session-c-litert-4.5x0",
+      "probe-session-c-session-c-litert-0x4.5"
+    ],
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 239.8203125,
+    "min_available_mib": 2832.78125,
+    "max_cpu_temp_c": 34.0,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.72064892784692,
+    "memory_trace": [
+      {
+        "t_s": 5.069542268058285,
+        "workers": {
+          "tracking": {
+            "rss_kib": 126460,
+            "pss_kib": 95520,
+            "private_kib": 77768,
+            "shared_kib": 48692,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 109704,
+            "pss_kib": 78717,
+            "private_kib": 60920,
+            "shared_kib": 48784,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 36.694454960525036
+      },
+      {
+        "t_s": 15.21368176001124,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134480,
+            "pss_kib": 103090,
+            "private_kib": 85120,
+            "shared_kib": 49360,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 112040,
+            "pss_kib": 80603,
+            "private_kib": 62588,
+            "shared_kib": 49452,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 38.62224891781807
+      },
+      {
+        "t_s": 25.10974538512528,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134572,
+            "pss_kib": 103182,
+            "private_kib": 85212,
+            "shared_kib": 49360,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 110704,
+            "pss_kib": 79267,
+            "private_kib": 61252,
+            "shared_kib": 49452,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 37.54144883714616
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 144,
+        "on_time": 72,
+        "late": 72,
+        "dropped": 0,
+        "fraction": 0.5,
+        "p50_ms": 207.77580770663917,
+        "p95_ms": 253.00506078638136,
+        "median_service_ms": 160.7840055366978,
+        "p95_queue_ms": 94.30973392445594,
+        "quality": 0.1842587185344237,
+        "hota": 0.1842587185344237,
+        "idf1": 0.23865877712031558,
+        "person_recall_iou50": 0.16858389527965092,
+        "worker_hwm_kib": 133860,
+        "startup_s": 0.04172871098853648,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.2222222222222222,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 300.0000000206962,
+        "median_forward_ms": 130.93297998420894,
+        "median_process_cpu_ms": 275.7997369999998,
+        "median_post_forward_ms": 2.4360589450225234,
+        "guard_drops": 0
+      },
+      "segmentation": {
+        "scheduled": 144,
+        "on_time": 144,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 91.40358376316726,
+        "p95_ms": 97.6208655978553,
+        "median_service_ms": 91.23849752359092,
+        "p95_queue_ms": 0.18337295623496175,
+        "quality": 0.6977629912523173,
+        "worker_hwm_kib": 111732,
+        "startup_s": 0.08164963009767234,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.2222222222222222,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 222.2222222222223,
+        "median_forward_ms": 83.78969400655478,
+        "median_process_cpu_ms": 171.36320149999995,
+        "median_post_forward_ms": 0.20505499560385942,
+        "guard_drops": 0
+      }
+    },
+    "tracking_inference_overlap": 0.5077249253028397,
+    "meets_qos": false,
+    "relative_quality": {
+      "tracking": 1.0,
+      "segmentation": 1.0
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert-0x5",
+    "route": "litert",
+    "split": "session-c",
+    "rates": [
+      0,
+      5.0
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 108.25390625,
+    "min_available_mib": 2911.87109375,
+    "max_cpu_temp_c": 29.5,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.3920534090139,
+    "memory_trace": [
+      {
+        "t_s": 5.060529154026881,
+        "workers": {
+          "segmentation": {
+            "rss_kib": 110440,
+            "pss_kib": 90207,
+            "private_kib": 71836,
+            "shared_kib": 38604,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 19.180919975042343
+      },
+      {
+        "t_s": 15.165369837079197,
+        "workers": {
+          "segmentation": {
+            "rss_kib": 109780,
+            "pss_kib": 89227,
+            "private_kib": 70536,
+            "shared_kib": 39244,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 18.322728108614683
+      },
+      {
+        "t_s": 25.019595868885517,
+        "workers": {
+          "segmentation": {
+            "rss_kib": 111220,
+            "pss_kib": 90667,
+            "private_kib": 71976,
+            "shared_kib": 39244,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 26.26766311004758
+      }
+    ],
+    "streams": {
+      "segmentation": {
+        "scheduled": 160,
+        "on_time": 160,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 95.32364958431572,
+        "p95_ms": 98.20244461297989,
+        "median_service_ms": 95.05935246124864,
+        "p95_queue_ms": 0.5734295002184806,
+        "quality": 0.6944673573871806,
+        "worker_hwm_kib": 112372,
+        "startup_s": 0.07854158105328679,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.2,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 200.00000000000017,
+        "median_forward_ms": 78.81038647610694,
+        "median_process_cpu_ms": 170.24965849999973,
+        "median_post_forward_ms": 0.1857579918578267,
+        "guard_drops": 0
+      }
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert-0x5.5",
+    "route": "litert",
+    "split": "session-c",
+    "rates": [
+      0,
+      5.5
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 108.23828125,
+    "min_available_mib": 2909.375,
+    "max_cpu_temp_c": 30.5,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.526900274911895,
+    "memory_trace": [
+      {
+        "t_s": 5.083364110905677,
+        "workers": {
+          "segmentation": {
+            "rss_kib": 110092,
+            "pss_kib": 89864,
+            "private_kib": 71512,
+            "shared_kib": 38580,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 18.66653119213879
+      },
+      {
+        "t_s": 15.017222887836397,
+        "workers": {
+          "segmentation": {
+            "rss_kib": 111384,
+            "pss_kib": 90836,
+            "private_kib": 72164,
+            "shared_kib": 39220,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 19.06294492073357
+      },
+      {
+        "t_s": 25.20288193388842,
+        "workers": {
+          "segmentation": {
+            "rss_kib": 111212,
+            "pss_kib": 90664,
+            "private_kib": 71992,
+            "shared_kib": 39220,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 18.247565953060985
+      }
+    ],
+    "streams": {
+      "segmentation": {
+        "scheduled": 176,
+        "on_time": 176,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 93.32103026099503,
+        "p95_ms": 96.84524295153096,
+        "median_service_ms": 92.97509747557342,
+        "p95_queue_ms": 0.6164094083942473,
+        "quality": 0.698427382245945,
+        "worker_hwm_kib": 112444,
+        "startup_s": 0.07848275708965957,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.18181818181818182,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 181.81818181818343,
+        "median_forward_ms": 78.70226551312953,
+        "median_process_cpu_ms": 168.34065499999974,
+        "median_post_forward_ms": 0.18448196351528168,
+        "guard_drops": 0
+      }
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert+litert-4.5x5.5",
+    "route": "litert+litert",
+    "split": "session-c",
+    "rates": [
+      4.5,
+      5.5
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "solo_ids": [
+      "probe-session-c-session-c-litert-4.5x0",
+      "probe-session-c-session-c-litert-0x5.5"
+    ],
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 238.23046875,
+    "min_available_mib": 2832.234375,
+    "max_cpu_temp_c": 34.0,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.731162145966664,
+    "memory_trace": [
+      {
+        "t_s": 5.059005564078689,
+        "workers": {
+          "tracking": {
+            "rss_kib": 122648,
+            "pss_kib": 91528,
+            "private_kib": 73708,
+            "shared_kib": 48940,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 109156,
+            "pss_kib": 78067,
+            "private_kib": 60276,
+            "shared_kib": 48880,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 37.015297915786505
+      },
+      {
+        "t_s": 15.228296318091452,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134716,
+            "pss_kib": 103145,
+            "private_kib": 85108,
+            "shared_kib": 49608,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 110180,
+            "pss_kib": 78638,
+            "private_kib": 60628,
+            "shared_kib": 49552,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 38.462355034425855
+      },
+      {
+        "t_s": 25.14107366790995,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134808,
+            "pss_kib": 103237,
+            "private_kib": 85200,
+            "shared_kib": 49608,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 110304,
+            "pss_kib": 78762,
+            "private_kib": 60752,
+            "shared_kib": 49552,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 37.822342943400145
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 144,
+        "on_time": 72,
+        "late": 72,
+        "dropped": 0,
+        "fraction": 0.5,
+        "p50_ms": 206.42996835522354,
+        "p95_ms": 256.274590594694,
+        "median_service_ms": 160.35531554371119,
+        "p95_queue_ms": 94.02443174039945,
+        "quality": 0.1842587185344237,
+        "hota": 0.1842587185344237,
+        "idf1": 0.23865877712031558,
+        "person_recall_iou50": 0.16858389527965092,
+        "worker_hwm_kib": 134096,
+        "startup_s": 0.04166918317787349,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.2222222222222222,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 300.0000000206962,
+        "median_forward_ms": 129.27293754182756,
+        "median_process_cpu_ms": 275.00505099999907,
+        "median_post_forward_ms": 2.292489050887525,
+        "guard_drops": 0
+      },
+      "segmentation": {
+        "scheduled": 176,
+        "on_time": 176,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 91.97998559102416,
+        "p95_ms": 97.72390883881599,
+        "median_service_ms": 91.8193495599553,
+        "p95_queue_ms": 0.20307471277192235,
+        "quality": 0.698427382245945,
+        "worker_hwm_kib": 111244,
+        "startup_s": 0.08186625712551177,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.18181818181818182,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 181.81818181818343,
+        "median_forward_ms": 83.61610502470285,
+        "median_process_cpu_ms": 171.9848984999981,
+        "median_post_forward_ms": 0.20437908824533224,
+        "guard_drops": 0
+      }
+    },
+    "tracking_inference_overlap": 0.461347370054322,
+    "meets_qos": false,
+    "relative_quality": {
+      "tracking": 1.0,
+      "segmentation": 1.0
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert-0x6",
+    "route": "litert",
+    "split": "session-c",
+    "rates": [
+      0,
+      6.0
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 108.15234375,
+    "min_available_mib": 2914.25,
+    "max_cpu_temp_c": 31.5,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.41146629815921,
+    "memory_trace": [
+      {
+        "t_s": 5.069077383959666,
+        "workers": {
+          "segmentation": {
+            "rss_kib": 109824,
+            "pss_kib": 89583,
+            "private_kib": 71224,
+            "shared_kib": 38600,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 17.930839909240603
+      },
+      {
+        "t_s": 15.181843139929697,
+        "workers": {
+          "segmentation": {
+            "rss_kib": 111056,
+            "pss_kib": 90495,
+            "private_kib": 71816,
+            "shared_kib": 39240,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 17.765523865818977
+      },
+      {
+        "t_s": 25.08815570292063,
+        "workers": {
+          "segmentation": {
+            "rss_kib": 110836,
+            "pss_kib": 90275,
+            "private_kib": 71596,
+            "shared_kib": 39240,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 17.820628825575113
+      }
+    ],
+    "streams": {
+      "segmentation": {
+        "scheduled": 192,
+        "on_time": 192,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 90.22062830626965,
+        "p95_ms": 94.27479706937447,
+        "median_service_ms": 89.87618098035455,
+        "p95_queue_ms": 0.601099559571594,
+        "quality": 0.6952219139533335,
+        "worker_hwm_kib": 110748,
+        "startup_s": 0.07830826798453927,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.16666666666666666,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 166.66666666666785,
+        "median_forward_ms": 78.63215310499072,
+        "median_process_cpu_ms": 165.32379700000098,
+        "median_post_forward_ms": 0.18344051204621792,
+        "guard_drops": 0
+      }
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert+litert-4.5x6",
+    "route": "litert+litert",
+    "split": "session-c",
+    "rates": [
+      4.5,
+      6.0
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "solo_ids": [
+      "probe-session-c-session-c-litert-4.5x0",
+      "probe-session-c-session-c-litert-0x6"
+    ],
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 237.8828125,
+    "min_available_mib": 2833.6171875,
+    "max_cpu_temp_c": 34.5,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.68886638106778,
+    "memory_trace": [
+      {
+        "t_s": 5.070486475015059,
+        "workers": {
+          "tracking": {
+            "rss_kib": 133596,
+            "pss_kib": 102593,
+            "private_kib": 84772,
+            "shared_kib": 48824,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 108608,
+            "pss_kib": 77717,
+            "private_kib": 59992,
+            "shared_kib": 48616,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 39.17090385220945
+      },
+      {
+        "t_s": 15.209978722035885,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134616,
+            "pss_kib": 103149,
+            "private_kib": 85112,
+            "shared_kib": 49504,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 109900,
+            "pss_kib": 78535,
+            "private_kib": 60584,
+            "shared_kib": 49316,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 38.898397935554385
+      },
+      {
+        "t_s": 25.099109455011785,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134712,
+            "pss_kib": 103245,
+            "private_kib": 85208,
+            "shared_kib": 49504,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 109676,
+            "pss_kib": 78311,
+            "private_kib": 60360,
+            "shared_kib": 49316,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 54.35283901169896
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 144,
+        "on_time": 72,
+        "late": 72,
+        "dropped": 0,
+        "fraction": 0.5,
+        "p50_ms": 205.7451152941212,
+        "p95_ms": 249.2024298990145,
+        "median_service_ms": 159.1066005639732,
+        "p95_queue_ms": 85.51289689494297,
+        "quality": 0.1842587185344237,
+        "hota": 0.1842587185344237,
+        "idf1": 0.23865877712031558,
+        "person_recall_iou50": 0.16858389527965092,
+        "worker_hwm_kib": 134044,
+        "startup_s": 0.03989904117770493,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.2222222222222222,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 300.0000000206962,
+        "median_forward_ms": 127.66802101396024,
+        "median_process_cpu_ms": 271.0773419999981,
+        "median_post_forward_ms": 2.2472013952210546,
+        "guard_drops": 0
+      },
+      "segmentation": {
+        "scheduled": 192,
+        "on_time": 192,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 92.52297389321029,
+        "p95_ms": 97.74767602793872,
+        "median_service_ms": 92.33640402089804,
+        "p95_queue_ms": 0.212686404120177,
+        "quality": 0.6952219139533335,
+        "worker_hwm_kib": 109564,
+        "startup_s": 0.08173509710468352,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.16666666666666666,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 166.66666666666785,
+        "median_forward_ms": 84.04435706324875,
+        "median_process_cpu_ms": 172.8656570000001,
+        "median_post_forward_ms": 0.20784256048500538,
+        "guard_drops": 0
+      }
+    },
+    "tracking_inference_overlap": 0.48996488864803633,
+    "meets_qos": false,
+    "relative_quality": {
+      "tracking": 1.0,
+      "segmentation": 1.0
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert-5x0",
+    "route": "litert",
+    "split": "session-c",
+    "rates": [
+      5.0,
+      0
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 132.1796875,
+    "min_available_mib": 2884.97265625,
+    "max_cpu_temp_c": 34.0,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.58803583192639,
+    "memory_trace": [
+      {
+        "t_s": 5.05652631400153,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134644,
+            "pss_kib": 114405,
+            "private_kib": 96048,
+            "shared_kib": 38596,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 19.10190097987652
+      },
+      {
+        "t_s": 15.17708575190045,
+        "workers": {
+          "tracking": {
+            "rss_kib": 123720,
+            "pss_kib": 103161,
+            "private_kib": 84484,
+            "shared_kib": 39236,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 23.78490101546049
+      },
+      {
+        "t_s": 25.05248741991818,
+        "workers": {
+          "tracking": {
+            "rss_kib": 135852,
+            "pss_kib": 115293,
+            "private_kib": 96616,
+            "shared_kib": 39236,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 18.47163005732
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 160,
+        "on_time": 80,
+        "late": 80,
+        "dropped": 0,
+        "fraction": 0.5,
+        "p50_ms": 202.90253404527903,
+        "p95_ms": 245.64544884487987,
+        "median_service_ms": 154.4554210267961,
+        "p95_queue_ms": 91.01799628697336,
+        "quality": 0.18417939059228935,
+        "hota": 0.18417939059228935,
+        "idf1": 0.2371967654986523,
+        "person_recall_iou50": 0.1672083784759841,
+        "worker_hwm_kib": 137000,
+        "startup_s": 0.03832442918792367,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.2,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 270.00000006519275,
+        "median_forward_ms": 123.20562195964158,
+        "median_process_cpu_ms": 263.4513105000001,
+        "median_post_forward_ms": 2.3933753836899996,
+        "guard_drops": 0
+      }
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert+litert-5x4.5",
+    "route": "litert+litert",
+    "split": "session-c",
+    "rates": [
+      5.0,
+      4.5
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "solo_ids": [
+      "probe-session-c-session-c-litert-5x0",
+      "probe-session-c-session-c-litert-0x4.5"
+    ],
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 238.33203125,
+    "min_available_mib": 2834.3828125,
+    "max_cpu_temp_c": 34.0,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.6968789070379,
+    "memory_trace": [
+      {
+        "t_s": 5.066896016942337,
+        "workers": {
+          "tracking": {
+            "rss_kib": 133688,
+            "pss_kib": 102577,
+            "private_kib": 84776,
+            "shared_kib": 48912,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 107804,
+            "pss_kib": 76687,
+            "private_kib": 58876,
+            "shared_kib": 48928,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 36.74059989862144
+      },
+      {
+        "t_s": 15.207950512878597,
+        "workers": {
+          "tracking": {
+            "rss_kib": 127352,
+            "pss_kib": 95784,
+            "private_kib": 77768,
+            "shared_kib": 49584,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 110188,
+            "pss_kib": 78600,
+            "private_kib": 60560,
+            "shared_kib": 49628,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 52.50551598146558
+      },
+      {
+        "t_s": 25.12239521392621,
+        "workers": {
+          "tracking": {
+            "rss_kib": 122792,
+            "pss_kib": 91224,
+            "private_kib": 73208,
+            "shared_kib": 49584,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 108856,
+            "pss_kib": 77268,
+            "private_kib": 59228,
+            "shared_kib": 49628,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 34.55477999523282
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 160,
+        "on_time": 79,
+        "late": 81,
+        "dropped": 0,
+        "fraction": 0.49375,
+        "p50_ms": 229.13252585567534,
+        "p95_ms": 256.4837738638744,
+        "median_service_ms": 158.68398908060044,
+        "p95_queue_ms": 95.59759465046227,
+        "quality": 0.18114283955810684,
+        "hota": 0.18114283955810684,
+        "idf1": 0.23377403846153846,
+        "person_recall_iou50": 0.1643192488262911,
+        "worker_hwm_kib": 134252,
+        "startup_s": 0.04108349001035094,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.2,
+        "fresh_within_two_periods": 0.99375,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 270.00000006519275,
+        "median_forward_ms": 127.4195546284318,
+        "median_process_cpu_ms": 270.39828100000034,
+        "median_post_forward_ms": 2.55561841186136,
+        "guard_drops": 0
+      },
+      "segmentation": {
+        "scheduled": 144,
+        "on_time": 144,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 92.52098377328366,
+        "p95_ms": 98.75317916739732,
+        "median_service_ms": 92.3269260674715,
+        "p95_queue_ms": 0.2166454098187387,
+        "quality": 0.6977629912523173,
+        "worker_hwm_kib": 109844,
+        "startup_s": 0.08154848008416593,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.2222222222222222,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 222.2222222222223,
+        "median_forward_ms": 83.89268792234361,
+        "median_process_cpu_ms": 173.23572900000084,
+        "median_post_forward_ms": 0.2011748729273677,
+        "guard_drops": 0
+      }
+    },
+    "tracking_inference_overlap": 0.3835702783349692,
+    "meets_qos": false,
+    "relative_quality": {
+      "tracking": 0.9835130791538755,
+      "segmentation": 1.0
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert+litert-5x5.5",
+    "route": "litert+litert",
+    "split": "session-c",
+    "rates": [
+      5.0,
+      5.5
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "solo_ids": [
+      "probe-session-c-session-c-litert-5x0",
+      "probe-session-c-session-c-litert-0x5.5"
+    ],
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 237.90625,
+    "min_available_mib": 2833.30078125,
+    "max_cpu_temp_c": 33.5,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.670258983038366,
+    "memory_trace": [
+      {
+        "t_s": 5.054265200858936,
+        "workers": {
+          "tracking": {
+            "rss_kib": 133604,
+            "pss_kib": 102574,
+            "private_kib": 84780,
+            "shared_kib": 48824,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 109064,
+            "pss_kib": 78056,
+            "private_kib": 60276,
+            "shared_kib": 48788,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 38.747773971408606
+      },
+      {
+        "t_s": 15.20136101800017,
+        "workers": {
+          "tracking": {
+            "rss_kib": 125592,
+            "pss_kib": 94123,
+            "private_kib": 76108,
+            "shared_kib": 49484,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 109944,
+            "pss_kib": 78507,
+            "private_kib": 60516,
+            "shared_kib": 49428,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 36.51231899857521
+      },
+      {
+        "t_s": 25.099854476051405,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134708,
+            "pss_kib": 103239,
+            "private_kib": 85224,
+            "shared_kib": 49484,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 110072,
+            "pss_kib": 78635,
+            "private_kib": 60644,
+            "shared_kib": 49428,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 36.19220806285739
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 160,
+        "on_time": 80,
+        "late": 80,
+        "dropped": 0,
+        "fraction": 0.5,
+        "p50_ms": 204.87221947405487,
+        "p95_ms": 254.95019413065165,
+        "median_service_ms": 159.0101810870692,
+        "p95_queue_ms": 94.06451723771168,
+        "quality": 0.18417939059228935,
+        "hota": 0.18417939059228935,
+        "idf1": 0.2371967654986523,
+        "person_recall_iou50": 0.1672083784759841,
+        "worker_hwm_kib": 134040,
+        "startup_s": 0.03958414401859045,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.2,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 270.00000006519275,
+        "median_forward_ms": 128.0221010092646,
+        "median_process_cpu_ms": 271.3421119999974,
+        "median_post_forward_ms": 2.464549499563873,
+        "guard_drops": 0
+      },
+      "segmentation": {
+        "scheduled": 176,
+        "on_time": 176,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 92.53470646217465,
+        "p95_ms": 97.25315863033757,
+        "median_service_ms": 92.36071002669632,
+        "p95_queue_ms": 0.192884705029428,
+        "quality": 0.698427382245945,
+        "worker_hwm_kib": 109692,
+        "startup_s": 0.0818522940389812,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.18181818181818182,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 181.81818181818343,
+        "median_forward_ms": 84.13488604128361,
+        "median_process_cpu_ms": 173.23637950000048,
+        "median_post_forward_ms": 0.20664441399276257,
+        "guard_drops": 0
+      }
+    },
+    "tracking_inference_overlap": 0.4599166534201001,
+    "meets_qos": false,
+    "relative_quality": {
+      "tracking": 1.0,
+      "segmentation": 1.0
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert-5.5x0",
+    "route": "litert",
+    "split": "session-c",
+    "rates": [
+      5.5,
+      0
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 131.92578125,
+    "min_available_mib": 2888.203125,
+    "max_cpu_temp_c": 32.0,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.76026235986501,
+    "memory_trace": [
+      {
+        "t_s": 5.056908688973635,
+        "workers": {
+          "tracking": {
+            "rss_kib": 122608,
+            "pss_kib": 102365,
+            "private_kib": 84004,
+            "shared_kib": 38604,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 17.83443591557443
+      },
+      {
+        "t_s": 15.160488984081894,
+        "workers": {
+          "tracking": {
+            "rss_kib": 135636,
+            "pss_kib": 115073,
+            "private_kib": 96392,
+            "shared_kib": 39244,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 19.156335154548287
+      },
+      {
+        "t_s": 25.01329847308807,
+        "workers": {
+          "tracking": {
+            "rss_kib": 135748,
+            "pss_kib": 115185,
+            "private_kib": 96504,
+            "shared_kib": 39244,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 19.43482900969684
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 176,
+        "on_time": 88,
+        "late": 88,
+        "dropped": 0,
+        "fraction": 0.5,
+        "p50_ms": 204.5995988883078,
+        "p95_ms": 245.13166409451514,
+        "median_service_ms": 153.33481947891414,
+        "p95_queue_ms": 91.97394642978907,
+        "quality": 0.1815868508711932,
+        "hota": 0.1815868508711932,
+        "idf1": 0.2346798571035999,
+        "person_recall_iou50": 0.16622516556291392,
+        "worker_hwm_kib": 135092,
+        "startup_s": 0.03863752004690468,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.18181818181818182,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 245.45454553497947,
+        "median_forward_ms": 122.92406300548464,
+        "median_process_cpu_ms": 261.77026300000074,
+        "median_post_forward_ms": 2.17779993545264,
+        "guard_drops": 0
+      }
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert+litert-5.5x5",
+    "route": "litert+litert",
+    "split": "session-c",
+    "rates": [
+      5.5,
+      5.0
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "solo_ids": [
+      "probe-session-c-session-c-litert-5.5x0",
+      "probe-session-c-session-c-litert-0x5"
+    ],
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 238.10546875,
+    "min_available_mib": 2832.46484375,
+    "max_cpu_temp_c": 34.5,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.673230775864795,
+    "memory_trace": [
+      {
+        "t_s": 5.048134060110897,
+        "workers": {
+          "tracking": {
+            "rss_kib": 121400,
+            "pss_kib": 90472,
+            "private_kib": 72756,
+            "shared_kib": 48644,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 109500,
+            "pss_kib": 78444,
+            "private_kib": 60592,
+            "shared_kib": 48908,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 36.49278613738716
+      },
+      {
+        "t_s": 15.180409291060641,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134608,
+            "pss_kib": 103199,
+            "private_kib": 85256,
+            "shared_kib": 49352,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 108772,
+            "pss_kib": 77243,
+            "private_kib": 59172,
+            "shared_kib": 49600,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 37.56749187596142
+      },
+      {
+        "t_s": 25.09541372791864,
+        "workers": {
+          "tracking": {
+            "rss_kib": 124160,
+            "pss_kib": 92751,
+            "private_kib": 74808,
+            "shared_kib": 49352,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 110536,
+            "pss_kib": 79007,
+            "private_kib": 60936,
+            "shared_kib": 49600,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 41.802619118243456
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 176,
+        "on_time": 88,
+        "late": 88,
+        "dropped": 0,
+        "fraction": 0.5,
+        "p50_ms": 203.98531947284937,
+        "p95_ms": 257.9042436555028,
+        "median_service_ms": 158.56803045608103,
+        "p95_queue_ms": 97.85517409909517,
+        "quality": 0.1815868508711932,
+        "hota": 0.1815868508711932,
+        "idf1": 0.2346798571035999,
+        "person_recall_iou50": 0.16622516556291392,
+        "worker_hwm_kib": 135480,
+        "startup_s": 0.03996519115753472,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.18181818181818182,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 245.45454553497947,
+        "median_forward_ms": 127.4174249265343,
+        "median_process_cpu_ms": 270.3554945000004,
+        "median_post_forward_ms": 2.429861109703779,
+        "guard_drops": 0
+      },
+      "segmentation": {
+        "scheduled": 160,
+        "on_time": 160,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 92.4385036341846,
+        "p95_ms": 97.95284370193258,
+        "median_service_ms": 92.25489804521203,
+        "p95_queue_ms": 0.20257491851225495,
+        "quality": 0.6944673573871806,
+        "worker_hwm_kib": 109824,
+        "startup_s": 0.08195729297585785,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.2,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 200.00000000000017,
+        "median_forward_ms": 84.07600200735033,
+        "median_process_cpu_ms": 172.8317454999999,
+        "median_post_forward_ms": 0.20286801736801863,
+        "guard_drops": 0
+      }
+    },
+    "tracking_inference_overlap": 0.42241380179546856,
+    "meets_qos": false,
+    "relative_quality": {
+      "tracking": 1.0,
+      "segmentation": 1.0
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert+litert-5.5x6",
+    "route": "litert+litert",
+    "split": "session-c",
+    "rates": [
+      5.5,
+      6.0
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "solo_ids": [
+      "probe-session-c-session-c-litert-5.5x0",
+      "probe-session-c-session-c-litert-0x6"
+    ],
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 238.42578125,
+    "min_available_mib": 2830.37109375,
+    "max_cpu_temp_c": 34.0,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.70121701993048,
+    "memory_trace": [
+      {
+        "t_s": 5.047691371990368,
+        "workers": {
+          "tracking": {
+            "rss_kib": 121512,
+            "pss_kib": 90502,
+            "private_kib": 72764,
+            "shared_kib": 48748,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 108992,
+            "pss_kib": 77858,
+            "private_kib": 60000,
+            "shared_kib": 48992,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 36.96576692163944
+      },
+      {
+        "t_s": 15.19107330404222,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134648,
+            "pss_kib": 103211,
+            "private_kib": 85260,
+            "shared_kib": 49388,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 110336,
+            "pss_kib": 78775,
+            "private_kib": 60704,
+            "shared_kib": 49632,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 49.42312394268811
+      },
+      {
+        "t_s": 25.1010144748725,
+        "workers": {
+          "tracking": {
+            "rss_kib": 127148,
+            "pss_kib": 95711,
+            "private_kib": 77760,
+            "shared_kib": 49388,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 110124,
+            "pss_kib": 78563,
+            "private_kib": 60492,
+            "shared_kib": 49632,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 55.60761014930904
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 176,
+        "on_time": 88,
+        "late": 88,
+        "dropped": 0,
+        "fraction": 0.5,
+        "p50_ms": 207.14327273890376,
+        "p95_ms": 258.40447179507464,
+        "median_service_ms": 159.14678142871708,
+        "p95_queue_ms": 97.75580035056919,
+        "quality": 0.1815868508711932,
+        "hota": 0.1815868508711932,
+        "idf1": 0.2346798571035999,
+        "person_recall_iou50": 0.16622516556291392,
+        "worker_hwm_kib": 135352,
+        "startup_s": 0.03976899408735335,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.18181818181818182,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 245.45454553497947,
+        "median_forward_ms": 128.3407105365768,
+        "median_process_cpu_ms": 271.71819400000174,
+        "median_post_forward_ms": 2.2784259635955095,
+        "guard_drops": 0
+      },
+      "segmentation": {
+        "scheduled": 192,
+        "on_time": 192,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 92.26867358665913,
+        "p95_ms": 96.69476340059191,
+        "median_service_ms": 92.10284694563597,
+        "p95_queue_ms": 0.21444312296807766,
+        "quality": 0.6952219139533335,
+        "worker_hwm_kib": 111528,
+        "startup_s": 0.08176010986790061,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.16666666666666666,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 166.66666666666785,
+        "median_forward_ms": 83.85473059024662,
+        "median_process_cpu_ms": 172.81352349999946,
+        "median_post_forward_ms": 0.20242552272975445,
+        "guard_drops": 0
+      }
+    },
+    "tracking_inference_overlap": 0.500597779179488,
+    "meets_qos": false,
+    "relative_quality": {
+      "tracking": 1.0,
+      "segmentation": 1.0
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert-6x0",
+    "route": "litert",
+    "split": "session-c",
+    "rates": [
+      6.0,
+      0
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 132.21875,
+    "min_available_mib": 2887.02734375,
+    "max_cpu_temp_c": 30.5,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.75764162116684,
+    "memory_trace": [
+      {
+        "t_s": 5.055714362068102,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134688,
+            "pss_kib": 114460,
+            "private_kib": 96108,
+            "shared_kib": 38580,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 18.95581092685461
+      },
+      {
+        "t_s": 15.162688951008022,
+        "workers": {
+          "tracking": {
+            "rss_kib": 127624,
+            "pss_kib": 107076,
+            "private_kib": 88404,
+            "shared_kib": 39220,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 18.9533110242337
+      },
+      {
+        "t_s": 25.015352081973106,
+        "workers": {
+          "tracking": {
+            "rss_kib": 129816,
+            "pss_kib": 109268,
+            "private_kib": 90596,
+            "shared_kib": 39220,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 19.03492701239884
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 192,
+        "on_time": 95,
+        "late": 97,
+        "dropped": 0,
+        "fraction": 0.4947916666666667,
+        "p50_ms": 207.7610824489966,
+        "p95_ms": 251.84720017714426,
+        "median_service_ms": 154.31424346752465,
+        "p95_queue_ms": 96.95894710021093,
+        "quality": 0.18063559592522357,
+        "hota": 0.18063559592522357,
+        "idf1": 0.23596906959341482,
+        "person_recall_iou50": 0.16531653165316532,
+        "worker_hwm_kib": 136988,
+        "startup_s": 0.038504392839968204,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.16666666666666666,
+        "fresh_within_two_periods": 0.9947916666666666,
+        "available_output_fraction": 0.9947916666666666,
+        "p95_output_age_ms": 225.00000001552323,
+        "median_forward_ms": 123.45712399110198,
+        "median_process_cpu_ms": 262.970705499999,
+        "median_post_forward_ms": 2.3613445227965713,
+        "guard_drops": 0
+      }
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert+litert-6x4.5",
+    "route": "litert+litert",
+    "split": "session-c",
+    "rates": [
+      6.0,
+      4.5
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "solo_ids": [
+      "probe-session-c-session-c-litert-6x0",
+      "probe-session-c-session-c-litert-0x4.5"
+    ],
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 238.45703125,
+    "min_available_mib": 2831.02734375,
+    "max_cpu_temp_c": 34.5,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.713513233931735,
+    "memory_trace": [
+      {
+        "t_s": 5.0712455050088465,
+        "workers": {
+          "tracking": {
+            "rss_kib": 133672,
+            "pss_kib": 102585,
+            "private_kib": 84788,
+            "shared_kib": 48884,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 107780,
+            "pss_kib": 76687,
+            "private_kib": 58880,
+            "shared_kib": 48900,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 35.90017114765942
+      },
+      {
+        "t_s": 15.225872253067791,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134852,
+            "pss_kib": 103306,
+            "private_kib": 85284,
+            "shared_kib": 49568,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 110224,
+            "pss_kib": 78686,
+            "private_kib": 60668,
+            "shared_kib": 49556,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 38.00375014543533
+      },
+      {
+        "t_s": 25.11829172098078,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134984,
+            "pss_kib": 103438,
+            "private_kib": 85416,
+            "shared_kib": 49568,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 108892,
+            "pss_kib": 77354,
+            "private_kib": 59336,
+            "shared_kib": 49556,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 37.77286107651889
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 192,
+        "on_time": 93,
+        "late": 99,
+        "dropped": 0,
+        "fraction": 0.484375,
+        "p50_ms": 213.9017143053934,
+        "p95_ms": 261.44711014349014,
+        "median_service_ms": 159.01119250338525,
+        "p95_queue_ms": 103.95986071089283,
+        "quality": 0.17858716901663405,
+        "hota": 0.17858716901663405,
+        "idf1": 0.23261630815407705,
+        "person_recall_iou50": 0.1623162316231623,
+        "worker_hwm_kib": 135884,
+        "startup_s": 0.04185230890288949,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.16666666666666666,
+        "fresh_within_two_periods": 0.984375,
+        "available_output_fraction": 0.9947916666666666,
+        "p95_output_age_ms": 225.00000001552323,
+        "median_forward_ms": 127.71519250236452,
+        "median_process_cpu_ms": 272.06390249999754,
+        "median_post_forward_ms": 2.3921000538393855,
+        "guard_drops": 0
+      },
+      "segmentation": {
+        "scheduled": 144,
+        "on_time": 144,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 93.6036859638989,
+        "p95_ms": 97.55598620977253,
+        "median_service_ms": 93.44796696677804,
+        "p95_queue_ms": 0.1773711061105132,
+        "quality": 0.6977629912523173,
+        "worker_hwm_kib": 110988,
+        "startup_s": 0.08153103711083531,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.2222222222222222,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 222.2222222222223,
+        "median_forward_ms": 85.33383894246072,
+        "median_process_cpu_ms": 175.18521600000048,
+        "median_post_forward_ms": 0.2066964516416192,
+        "guard_drops": 0
+      }
+    },
+    "tracking_inference_overlap": 0.3798051797638074,
+    "meets_qos": false,
+    "relative_quality": {
+      "tracking": 0.9886598934274422,
+      "segmentation": 1.0
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert+litert-6x5",
+    "route": "litert+litert",
+    "split": "session-c",
+    "rates": [
+      6.0,
+      5.0
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "solo_ids": [
+      "probe-session-c-session-c-litert-6x0",
+      "probe-session-c-session-c-litert-0x5"
+    ],
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 238.16015625,
+    "min_available_mib": 2834.47265625,
+    "max_cpu_temp_c": 33.5,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.7364093598444,
+    "memory_trace": [
+      {
+        "t_s": 5.079738625092432,
+        "workers": {
+          "tracking": {
+            "rss_kib": 133716,
+            "pss_kib": 102626,
+            "private_kib": 84792,
+            "shared_kib": 48924,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 109372,
+            "pss_kib": 78350,
+            "private_kib": 60592,
+            "shared_kib": 48780,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 49.09020592458546
+      },
+      {
+        "t_s": 15.23564403411001,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134756,
+            "pss_kib": 103210,
+            "private_kib": 85164,
+            "shared_kib": 49592,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 109760,
+            "pss_kib": 78268,
+            "private_kib": 60284,
+            "shared_kib": 49476,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 37.671458907425404
+      },
+      {
+        "t_s": 25.12888291408308,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134888,
+            "pss_kib": 103342,
+            "private_kib": 85296,
+            "shared_kib": 49592,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 108708,
+            "pss_kib": 77216,
+            "private_kib": 59232,
+            "shared_kib": 49476,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 39.10393198020756
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 192,
+        "on_time": 91,
+        "late": 101,
+        "dropped": 0,
+        "fraction": 0.4739583333333333,
+        "p50_ms": 227.81385004054755,
+        "p95_ms": 263.4785052156076,
+        "median_service_ms": 158.5032409057021,
+        "p95_queue_ms": 103.3473766874522,
+        "quality": 0.17521159930359,
+        "hota": 0.17521159930359,
+        "idf1": 0.23042168674698796,
+        "person_recall_iou50": 0.15991599159915992,
+        "worker_hwm_kib": 134240,
+        "startup_s": 0.040660992031916976,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.16666666666666666,
+        "fresh_within_two_periods": 0.9739583333333334,
+        "available_output_fraction": 0.9947916666666666,
+        "p95_output_age_ms": 225.00000001552323,
+        "median_forward_ms": 128.25475458521396,
+        "median_process_cpu_ms": 271.3728955000025,
+        "median_post_forward_ms": 2.253581886179745,
+        "guard_drops": 0
+      },
+      "segmentation": {
+        "scheduled": 160,
+        "on_time": 160,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 93.23096461594105,
+        "p95_ms": 99.45759770926081,
+        "median_service_ms": 93.09060650411993,
+        "p95_queue_ms": 0.19543581875041127,
+        "quality": 0.6944673573871806,
+        "worker_hwm_kib": 109720,
+        "startup_s": 0.08162766695022583,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.2,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 200.00000000000017,
+        "median_forward_ms": 84.55021807458252,
+        "median_process_cpu_ms": 173.43377399999937,
+        "median_post_forward_ms": 0.20911917090415955,
+        "guard_drops": 0
+      }
+    },
+    "tracking_inference_overlap": 0.43364485628117394,
+    "meets_qos": false,
+    "relative_quality": {
+      "tracking": 0.9699727144373089,
+      "segmentation": 1.0
+    }
+  },
+  {
+    "board": "nano",
+    "id": "probe-session-c-session-c-litert+litert-6x6",
+    "route": "litert+litert",
+    "split": "session-c",
+    "rates": [
+      6.0,
+      6.0
+    ],
+    "models": [
+      "det_nano",
+      "seg_person"
+    ],
+    "engines": [
+      "litert",
+      "litert"
+    ],
+    "seconds": 32,
+    "allow_loop": true,
+    "profile_components": true,
+    "threads": [
+      2,
+      2
+    ],
+    "affinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "allow_spinning": [
+      null,
+      null
+    ],
+    "tracking_guard_s": 0.0,
+    "solo_ids": [
+      "probe-session-c-session-c-litert-6x0",
+      "probe-session-c-session-c-litert-0x6"
+    ],
+    "profile_memory": true,
+    "tracking_odd_gap": 0.35,
+    "segment_phase_s": 0.045,
+    "status": "complete",
+    "peak_rss_mib": 238.13671875,
+    "min_available_mib": 2830.234375,
+    "max_cpu_temp_c": 34.0,
+    "temperature_samples": 34,
+    "pi_flags": [],
+    "wall_s": 33.7279577429872,
+    "memory_trace": [
+      {
+        "t_s": 5.075477613834664,
+        "workers": {
+          "tracking": {
+            "rss_kib": 133508,
+            "pss_kib": 102559,
+            "private_kib": 84780,
+            "shared_kib": 48728,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 108724,
+            "pss_kib": 77772,
+            "private_kib": 59992,
+            "shared_kib": 48732,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 37.43228688836098
+      },
+      {
+        "t_s": 15.207927574869245,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134640,
+            "pss_kib": 103259,
+            "private_kib": 85272,
+            "shared_kib": 49368,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 110100,
+            "pss_kib": 78702,
+            "private_kib": 60700,
+            "shared_kib": 49400,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 39.475813042372465
+      },
+      {
+        "t_s": 25.111905592959374,
+        "workers": {
+          "tracking": {
+            "rss_kib": 134776,
+            "pss_kib": 103395,
+            "private_kib": 85408,
+            "shared_kib": 49368,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          },
+          "segmentation": {
+            "rss_kib": 109876,
+            "pss_kib": 78478,
+            "private_kib": 60476,
+            "shared_kib": 49400,
+            "swap_kib": 0,
+            "swap_pss_kib": 0
+          }
+        },
+        "sample_ms": 50.525021040812135
+      }
+    ],
+    "streams": {
+      "tracking": {
+        "scheduled": 192,
+        "on_time": 91,
+        "late": 101,
+        "dropped": 0,
+        "fraction": 0.4739583333333333,
+        "p50_ms": 219.98094907030463,
+        "p95_ms": 268.12877111369744,
+        "median_service_ms": 161.76532651297748,
+        "p95_queue_ms": 106.21367749990895,
+        "quality": 0.1736837226118413,
+        "hota": 0.1736837226118413,
+        "idf1": 0.22847100175746923,
+        "person_recall_iou50": 0.15901590159015902,
+        "worker_hwm_kib": 135544,
+        "startup_s": 0.04184179287403822,
+        "model": "det_nano",
+        "engine": "litert",
+        "deadline_s": 0.16666666666666666,
+        "fresh_within_two_periods": 0.9739583333333334,
+        "available_output_fraction": 0.9947916666666666,
+        "p95_output_age_ms": 225.00000001552323,
+        "median_forward_ms": 131.6216349368915,
+        "median_process_cpu_ms": 278.2736455000023,
+        "median_post_forward_ms": 2.1768619772046804,
+        "guard_drops": 0
+      },
+      "segmentation": {
+        "scheduled": 192,
+        "on_time": 192,
+        "late": 0,
+        "dropped": 0,
+        "fraction": 1.0,
+        "p50_ms": 94.4038990419358,
+        "p95_ms": 98.60413993010297,
+        "median_service_ms": 94.23080703709275,
+        "p95_queue_ms": 0.1801133039407432,
+        "quality": 0.6952219139533335,
+        "worker_hwm_kib": 111100,
+        "startup_s": 0.08162662293761969,
+        "model": "seg_person",
+        "engine": "litert",
+        "deadline_s": 0.16666666666666666,
+        "fresh_within_two_periods": 1.0,
+        "available_output_fraction": 1.0,
+        "p95_output_age_ms": 166.66666666666785,
+        "median_forward_ms": 85.41408542077988,
+        "median_process_cpu_ms": 175.63773599999988,
+        "median_post_forward_ms": 0.21450896747410297,
+        "guard_drops": 0
+      }
+    },
+    "tracking_inference_overlap": 0.6524528745299963,
+    "meets_qos": false,
+    "relative_quality": {
+      "tracking": 0.9615143777295142,
+      "segmentation": 1.0
+    }
+  }
+]

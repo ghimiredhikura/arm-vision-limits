@@ -1,0 +1,29 @@
+id,block,arrival,cameras,seconds,engine,threads,status,timing_and_quality,min_on_time_fraction,min_relative_hota,peak_rss_mib,peak_sampled_pss_mib,passes_rss_256,passes_pss_256,worst_p95_output_age_ms,pi_flags,cpu_affinity
+tensorrt-a-staggered-3-t4,a,staggered,3,120,tensorrt,4,complete,True,1.0,1.0,1433.390625,1283.466796875,False,False,333.3333333333357,,
+litert-a-synchronized-3-t3-cpu123,a,synchronized,3,120,litert,3,complete,False,0.5333333333333333,0.5349961195021514,143.94140625,123.8779296875,False,False,666.6666666666714,,"[1, 2, 3]"
+executorch-a-synchronized-3-t3,a,synchronized,3,120,executorch,3,complete,False,0.5638888888888889,0.5639176457822186,134.01953125,113.9521484375,False,False,666.6666666666714,,
+executorch-b-synchronized-3-t3,b,synchronized,3,120,executorch,3,complete,False,0.5194444444444445,0.527254117643924,136.171875,116.1025390625,False,False,666.6666666666714,,
+tensorrt-b-staggered-3-t4,b,staggered,3,120,tensorrt,4,complete,True,1.0,1.0,1433.96484375,1284.0087890625,False,False,333.3333333333357,,
+executorch-a-staggered-3-t4,a,staggered,3,120,executorch,4,complete,True,1.0,1.0,134.09765625,114.0283203125,True,True,333.3333333333357,,
+litert-b-synchronized-3-t3-cpu123,b,synchronized,3,120,litert,3,complete,False,0.5444444444444444,0.5504509252656663,144.14453125,124.0732421875,False,False,666.6666666666714,,"[1, 2, 3]"
+litert-a-synchronized-3-t3,a,synchronized,3,120,litert,3,complete,False,0.55,0.5512493042226527,143.95703125,123.8837890625,False,False,666.6666666666714,,
+litert-a-synchronized-3-t2,a,synchronized,3,120,litert,2,complete,False,0.4,0.398577639744866,143.546875,123.4736328125,False,False,1000.0000000000018,,
+executorch-a-synchronized-3-t2,a,synchronized,3,120,executorch,2,complete,False,0.38333333333333336,0.39140923698149716,133.57421875,113.5048828125,False,False,1000.0000000000039,,
+litert-b-synchronized-3-t4,b,synchronized,3,120,litert,4,complete,True,0.9944444444444445,0.9952146996225332,146.1875,126.1142578125,True,True,333.3333333333357,,
+litert-b-synchronized-3-t2-cpu23,b,synchronized,3,120,litert,2,complete,False,0.39166666666666666,0.40108791919731324,143.765625,123.697265625,False,False,1000.0000000000018,,"[2, 3]"
+executorch-b-synchronized-3-t2,b,synchronized,3,120,executorch,2,complete,False,0.3611111111111111,0.3706889573354077,134.015625,113.9462890625,False,False,1000.000000000007,,
+executorch-b-synchronized-3-t4,b,synchronized,3,120,executorch,4,complete,True,1.0,1.0,134.6875,114.6181640625,True,True,333.3333333333357,,
+executorch-a-synchronized-3-t4,a,synchronized,3,120,executorch,4,complete,True,1.0,1.0,136.15234375,116.0849609375,True,True,333.3333333333357,,
+executorch-b-synchronized-3-t3-cpu123,b,synchronized,3,120,executorch,3,complete,False,0.55,0.555801394666344,134.19140625,114.1220703125,False,False,666.6666666666714,,"[1, 2, 3]"
+litert-b-staggered-3-t4,b,staggered,3,120,litert,4,complete,True,1.0,1.0,144.1875,124.1142578125,True,True,333.3333333333357,,
+executorch-a-synchronized-3-t2-cpu23,a,synchronized,3,120,executorch,2,complete,False,0.39166666666666666,0.38824223683149495,132.45703125,112.3876953125,False,False,1000.000000000007,,"[2, 3]"
+tensorrt-b-synchronized-3-t4,b,synchronized,3,120,tensorrt,4,complete,True,1.0,1.0,1433.703125,1283.7744140625,False,False,333.3333333333357,,
+litert-a-staggered-3-t4,a,staggered,3,120,litert,4,complete,True,1.0,1.0,143.94140625,123.8681640625,True,True,333.3333333333357,,
+executorch-a-synchronized-3-t3-cpu123,a,synchronized,3,120,executorch,3,complete,False,0.55,0.5499268891345334,133.90625,113.841796875,False,False,666.6666666666714,,"[1, 2, 3]"
+litert-b-synchronized-3-t2,b,synchronized,3,120,litert,2,complete,False,0.3888888888888889,0.3976681881772739,143.80859375,123.7353515625,False,False,1000.0000000000018,,
+tensorrt-a-synchronized-3-t4,a,synchronized,3,120,tensorrt,4,complete,False,0.9888888888888889,0.9903192529788895,1433.4765625,1283.5400390625,False,False,333.3333333333357,,
+executorch-b-synchronized-3-t2-cpu23,b,synchronized,3,120,executorch,2,complete,False,0.37777777777777777,0.4050376794598296,133.87109375,113.8017578125,False,False,1000.0,,"[2, 3]"
+litert-a-synchronized-3-t2-cpu23,a,synchronized,3,120,litert,2,complete,False,0.4027777777777778,0.4017716126747517,143.52734375,123.4638671875,False,False,1000.000000000001,,"[2, 3]"
+executorch-b-staggered-3-t4,b,staggered,3,120,executorch,4,complete,True,0.9972222222222222,0.9976676206544585,136.4609375,116.3916015625,True,True,333.3333333333357,,
+litert-a-synchronized-3-t4,a,synchronized,3,120,litert,4,complete,True,1.0,1.0,143.8515625,123.7880859375,True,True,333.3333333333357,,
+litert-b-synchronized-3-t3,b,synchronized,3,120,litert,3,complete,False,0.5527777777777778,0.559089869211402,139.02734375,118.9541015625,False,False,666.6666666666714,,

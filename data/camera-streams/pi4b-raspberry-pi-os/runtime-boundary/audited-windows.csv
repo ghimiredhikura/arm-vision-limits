@@ -1,0 +1,13 @@
+id,block,arrival,cameras,seconds,engine,threads,status,timing_and_quality,min_on_time_fraction,min_relative_hota,peak_rss_mib,peak_sampled_pss_mib,passes_rss_256,passes_pss_256,worst_p95_output_age_ms,pi_flags
+litert-a-synchronized-2-t4,a,synchronized,2,120,litert,4,complete,True,0.9944444444444445,0.9946935413635889,144.91796875,121.6611328125,True,True,333.3333333333357,0x0
+executorch-a-synchronized-2-t4,a,synchronized,2,120,executorch,4,complete,True,0.9972222222222222,0.9971017852769887,132.61328125,109.3603515625,True,True,333.3333333333357,0x0
+litert-a-staggered-2-t4,a,staggered,2,120,litert,4,complete,True,1.0,1.0,144.95703125,121.7001953125,True,True,333.3333333333357,0x0
+ncnn-a-staggered-2-t4,a,staggered,2,120,ncnn,4,complete,True,0.9944444444444445,0.9949369597765191,129.078125,105.8251953125,True,True,333.3333333333357,0x0
+litert-b-staggered-2-t4,b,staggered,2,120,litert,4,complete,True,1.0,1.0,145.328125,122.0751953125,True,True,333.3333333333357,0x0
+litert-b-synchronized-2-t4,b,synchronized,2,120,litert,4,complete,True,0.9916666666666667,0.9926764942047706,145.2578125,122.015625,True,True,333.3333333333357,0x0
+executorch-b-synchronized-2-t4,b,synchronized,2,120,executorch,4,complete,True,0.9972222222222222,0.9977244519125081,133.76953125,110.5166015625,True,True,333.3333333333357,0x0
+executorch-b-staggered-2-t4,b,staggered,2,120,executorch,4,complete,True,1.0,1.0,133.125,109.8720703125,True,True,333.3333333333357,0x0
+ncnn-a-synchronized-2-t4,a,synchronized,2,120,ncnn,4,complete,False,0.9777777777777777,0.9790864002765636,129.07421875,105.8212890625,False,False,333.3333333333357,0x0
+ncnn-b-synchronized-2-t4,b,synchronized,2,120,ncnn,4,complete,False,0.975,0.9786571654181644,129.296875,106.0439453125,False,False,333.3333333333357,0x0
+ncnn-b-staggered-2-t4,b,staggered,2,120,ncnn,4,complete,False,0.9777777777777777,0.9811906541200397,129.36328125,106.1142578125,False,False,333.3333333333357,0x0
+executorch-a-staggered-2-t4,a,staggered,2,120,executorch,4,complete,True,1.0,1.0,133.44140625,110.1884765625,True,True,333.3333333333357,0x0

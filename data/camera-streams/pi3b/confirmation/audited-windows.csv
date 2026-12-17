@@ -1,0 +1,5 @@
+id,block,arrival,cameras,seconds,engine,threads,status,timing_and_quality,min_on_time_fraction,min_relative_hota,peak_rss_mib,peak_sampled_pss_mib,passes_rss_256,passes_pss_256,worst_p95_output_age_ms,pi_flags
+litert-b-synchronized-1,b,synchronized,1,120,litert,4,complete,False,0.005555555555555556,0.021358104436625003,131.90625,108.8037109375,False,False,1000.0000000000018,"0xd0000,0xd0005"
+litert-b-staggered-1,b,staggered,1,120,litert,4,complete,False,0.005555555555555556,0.01585794527067342,138.70703125,115.619140625,False,False,1000.0000000000018,"0xd0000,0xd0005"
+litert-a-staggered-1,a,staggered,1,120,litert,4,complete,False,0.0,0.0,138.66796875,115.5654296875,False,False,1000.0000000000018,"0xd0000,0xd0005"
+litert-a-synchronized-1,a,synchronized,1,120,litert,4,complete,False,0.0,0.0,138.671875,115.5693359375,False,False,1000.0000000000001,"0xd0000,0xd0005"

@@ -1,0 +1,7 @@
+Board,Operating system and software,Active CPU cores and power mode,TensorRT version
+Raspberry Pi 3B+,Raspberry Pi OS 64-bit (Debian 13),4 cores,--
+Raspberry Pi 4B,Raspberry Pi OS 64-bit (Debian 13),4 cores,--
+Raspberry Pi 4B,"Ubuntu Server 26.04.1 LTS, 64-bit",4 cores,--
+Jetson Nano,JetPack 4.6.1 (Jetson Linux R32.7.1),"4 cores, MAXN",8.2.1.8
+Jetson Xavier NX,JetPack 5.1.2 (Jetson Linux R35.4.1),"4 cores, 10 W Desktop",8.5.2.2
+Jetson AGX Orin,JetPack 5.1.2 (Jetson Linux R35.4.1),"12 cores, MAXN",8.5.2.2

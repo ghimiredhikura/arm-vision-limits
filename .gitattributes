@@ -1,0 +1,2 @@
+# Preserve input bytes so measurement checksums match on every platform.
+data/** -text whitespace=cr-at-eol

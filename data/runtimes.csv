@@ -1,0 +1,14 @@
+Runtime or compiler,GitHub repository,Tested version,Release year,Image classification,Two-service tests,Multi-stream tracking
+Apache TVM,https://github.com/apache/tvm,0.27.0.post1,2026,Yes,Yes,--
+Arm NN,https://github.com/ARM-software/armnn,26.07,2026,Yes,Yes,--
+ExecuTorch,https://github.com/pytorch/executorch,1.6.0+cpu,2026,Yes,Yes,Yes
+LiteRT,https://github.com/google-ai-edge/LiteRT,2.4.1,2026,Yes,Yes,Yes
+MNN,https://github.com/alibaba/MNN,3.6.2,2026,Yes,Yes,--
+NCNN,https://github.com/Tencent/ncnn,1.0.20261020,2026,Yes,Yes,Yes
+NVIDIA TensorRT,https://github.com/NVIDIA/TensorRT,"8.2.1.8, 8.5.2.2","2021, 2023",Yes,Yes,Yes
+ONNX Runtime,https://github.com/microsoft/onnxruntime,1.32.0,2026,Yes,Yes,--
+OpenCV DNN,https://github.com/opencv/opencv,5.1.0.95,2026,Yes,Yes,--
+OpenVINO,https://github.com/openvinotoolkit/openvino,2026.5.0,2026,Yes,Yes,--
+Paddle Lite,https://github.com/PaddlePaddle/Paddle-Lite,2.12,2022,Yes,Yes,--
+PyTorch,https://github.com/pytorch/pytorch,2.15.0+cpu,2026,Yes,Yes,--
+Tengine Lite,https://github.com/OAID/Tengine,1.5,2021,Yes,Yes,--

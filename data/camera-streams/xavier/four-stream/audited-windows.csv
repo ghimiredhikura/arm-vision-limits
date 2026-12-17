@@ -1,0 +1,9 @@
+id,block,arrival,cameras,seconds,engine,threads,status,timing_and_quality,min_on_time_fraction,min_relative_hota,peak_rss_mib,peak_sampled_pss_mib,passes_rss_256,passes_pss_256,worst_p95_output_age_ms,pi_flags
+tensorrt-b-synchronized-4-t4,b,synchronized,4,120,tensorrt,4,complete,True,1.0,1.0,1242.84765625,1023.291015625,False,False,333.3333333333357,
+tensorrt-a-staggered-4-t4,a,staggered,4,120,tensorrt,4,complete,True,1.0,1.0,1242.26171875,1022.677734375,False,False,333.3333333333357,
+litert-b-synchronized-4-t4,b,synchronized,4,120,litert,4,complete,False,0.9888888888888889,0.9821401432091217,153.0390625,132.953125,False,False,333.3333333333357,
+tensorrt-a-synchronized-4-t4,a,synchronized,4,120,tensorrt,4,complete,True,1.0,1.0,1242.0859375,1022.51171875,False,False,333.3333333333357,
+litert-a-synchronized-4-t4,a,synchronized,4,120,litert,4,complete,True,0.9916666666666667,0.9852807870905588,150.34375,130.2529296875,True,True,333.3333333333357,
+tensorrt-b-staggered-4-t4,b,staggered,4,120,tensorrt,4,complete,True,1.0,1.0,1244.81640625,1025.2470703125,False,False,333.3333333333357,
+litert-a-staggered-4-t4,a,staggered,4,120,litert,4,complete,True,1.0,1.0,150.3515625,130.255859375,True,True,333.3333333333357,
+litert-b-staggered-4-t4,b,staggered,4,120,litert,4,complete,True,1.0,1.0,150.80078125,130.712890625,True,True,333.3333333333357,
