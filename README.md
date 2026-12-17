@@ -25,7 +25,7 @@ Of 36 reserved cases on Jetson Nano and AGX Orin, 20 passed the 120-second refer
 
 Co-run time is per board and input block. The matched short solo controls took 265.6 seconds on average.
 
-![Rate-pair decision outcomes for regular frame arrivals and bursty tracking arrivals](https://github.com/ghimiredhikura/arm-edge-concurrent-vision/releases/download/v1.0.0/profiling-decisions.png)
+![Rate-pair decision outcomes for regular frame arrivals and bursty tracking arrivals](https://github.com/ghimiredhikura/arm-vision-limits/releases/download/v1.0.0/profiling-decisions.png)
 
 ## Repository layout
 

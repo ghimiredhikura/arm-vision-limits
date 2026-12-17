@@ -3,8 +3,8 @@ message: "If you use the code or measurements, please cite this repository."
 title: Concurrent Vision on ARM Edge Devices
 type: software
 version: "1.0.0"
-repository-code: https://github.com/ghimiredhikura/arm-edge-concurrent-vision
-url: https://github.com/ghimiredhikura/arm-edge-concurrent-vision/releases/tag/v1.0.0
+repository-code: https://github.com/ghimiredhikura/arm-vision-limits
+url: https://github.com/ghimiredhikura/arm-vision-limits/releases/tag/v1.0.0
 authors:
 - family-names: Ghimire
   given-names: Deepak
